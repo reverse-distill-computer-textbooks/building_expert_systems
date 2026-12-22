@@ -1,0 +1,77 @@
+[
+  {
+    "file": "README.md",
+    "title": "Building Expert Systems",
+    "part": "Start"
+  },
+  {
+    "file": "CHAPTERS.md",
+    "title": "Chapter index",
+    "part": "Start"
+  },
+  {
+    "file": "ch01.md",
+    "title": "Chapter 1 · Overview: separating knowledge from inference",
+    "part": "Part I · Introduction"
+  },
+  {
+    "file": "ch02.md",
+    "title": "Chapter 2 · What makes a system expert?",
+    "part": "Part I · Introduction"
+  },
+  {
+    "file": "ch03.md",
+    "title": "Chapter 3 · Knowledge representation and control",
+    "part": "Part I · Introduction"
+  },
+  {
+    "file": "ch04.md",
+    "title": "Chapter 4 · Architecture and state",
+    "part": "Part II · Building"
+  },
+  {
+    "file": "ch05.md",
+    "title": "Chapter 5 · Building and maintaining the knowledge base",
+    "part": "Part II · Building"
+  },
+  {
+    "file": "ch06.md",
+    "title": "Chapter 6 · Choosing an expert-system tool",
+    "part": "Part II · Building"
+  },
+  {
+    "file": "ch07.md",
+    "title": "Chapter 7 · Reasoning about which reasoning to do",
+    "part": "Part III · Evaluation"
+  },
+  {
+    "file": "ch08.md",
+    "title": "Chapter 8 · Evaluation and case design",
+    "part": "Part III · Evaluation"
+  },
+  {
+    "file": "ch09.md",
+    "title": "Chapter 9 · Choosing a representation and execution model",
+    "part": "Part IV · Tools"
+  },
+  {
+    "file": "ch10.md",
+    "title": "Chapter 10 · Lessons from a historical emergency-planning case",
+    "part": "Part V · Case study"
+  },
+  {
+    "file": "appendix.md",
+    "title": "Appendix · How to read a trace",
+    "part": "Part V · Case study"
+  },
+  {
+    "file": "examples.md",
+    "title": "Runnable Python and Rust lab",
+    "part": "Practice"
+  },
+  {
+    "file": "REFERENCES.md",
+    "title": "Sources and scope",
+    "part": "Practice"
+  }
+]

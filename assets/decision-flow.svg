@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" role="img" aria-labelledby="title">
+<title id="title">Evidence, rule trace, and accountable decision</title>
+<rect width="800" height="240" rx="18" fill="#eef8f5"/>
+<g fill="#fff" stroke="#346765" stroke-width="2">
+<rect x="25" y="75" width="220" height="100" rx="12"/><rect x="290" y="75" width="220" height="100" rx="12"/><rect x="555" y="75" width="220" height="100" rx="12"/></g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#183739">
+<text x="135" y="115" font-size="23">Evidence snapshot</text><text x="135" y="148" font-size="17">Yes · No · Unknown</text>
+<text x="400" y="115" font-size="23">Rule evaluation</text><text x="400" y="148" font-size="17">Keep all fired rule IDs</text>
+<text x="665" y="115" font-size="23">Recommendation</text><text x="665" y="148" font-size="17">Resolve or flag conflict</text></g>
+<g fill="#346765"><path d="M250 120h19v-7l15 12-15 12v-7h-19z"/><path d="M515 120h19v-7l15 12-15 12v-7h-19z"/></g></svg>
